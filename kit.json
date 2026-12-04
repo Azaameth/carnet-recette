@@ -7,7 +7,8 @@
       "description": "Vérification complète, exigée avant tout commit qui touche au code",
       "commandes": [
         "node scripts/check-secrets.mjs",
-        "node --test .claude/hooks/*.test.mjs scripts/*.test.mjs"
+        "node --test .claude/hooks/*.test.mjs scripts/*.test.mjs",
+        "node scripts/recettes.mjs"
       ]
     }
   },

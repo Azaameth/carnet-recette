@@ -1,0 +1,33 @@
+{
+  "id": "cabillaud-epinards-sauce-skyr",
+  "titre": "Cabillaud, épinards et sauce skyr",
+  "section": "rapide",
+  "portions": 2,
+  "ingredients": [
+    { "nom": "Dos de cabillaud", "quantite": 300, "unite": "g" },
+    { "nom": "Pommes de terre", "quantite": 400, "unite": "g" },
+    { "nom": "Épinards frais", "quantite": 400, "unite": "g" },
+    { "nom": "Ail", "quantite": 5, "unite": "g" },
+    { "nom": "Huile d'olive", "quantite": 10, "unite": "ml" },
+    { "nom": "Skyr nature", "quantite": 150, "unite": "g" },
+    { "nom": "Moutarde", "quantite": 10, "unite": "g" },
+    { "nom": "Jus de citron", "quantite": 15, "unite": "ml" },
+    { "nom": "Aneth frais", "quantite": 5, "unite": "g" },
+    { "nom": "Sel", "quantite": 2, "unite": "g" }
+  ],
+  "etapes": [
+    "Cuire les pommes de terre à la vapeur ou à l'eau, 20 min environ.",
+    "Mélanger le skyr, la moutarde, le jus de citron et l'aneth ciselé ; saler. Réserver au frais.",
+    "Faire tomber les épinards 3 min à la poêle avec la moitié de l'huile et l'ail haché.",
+    "Saisir le cabillaud dans le reste de l'huile, 3 à 4 min par face selon l'épaisseur.",
+    "Servir le poisson sur les épinards, avec les pommes de terre et la sauce skyr à part."
+  ],
+  "nutrition": { "kcal": 430, "proteines": 45 },
+  "conservation": "À consommer tout de suite (1 jour au frigo au maximum)",
+  "tags": {
+    "proteine": ["poisson"],
+    "legume": ["epinards"],
+    "feculent": ["pommes-de-terre"],
+    "conservation": ["frais"]
+  }
+}

@@ -59,9 +59,9 @@ Un carnet de recettes web public, consulté surtout sur téléphone. Deux sectio
 
 **Vérification :** `node scripts/verifier.mjs`.
 
-- [ ] Le format couvre : titre, section (`rapide` ou `batch`), portions de base, ingrédients (quantité en `g`, ou en `ml` pour les liquides), étapes, kcal et protéines par portion, conservation, tags (protéine, légume, féculent, conservation)
-- [ ] Une recette invalide (champ manquant, section ou tag inconnu, unité autre que `g` ou `ml`, id différent du nom de fichier) fait échouer la validation avec un message clair
-- [ ] `recettes/index.json` est généré à partir des fichiers, trié par titre
+- [x] Le format couvre : titre, section (`rapide` ou `batch`), portions de base, ingrédients (quantité en `g`, ou en `ml` pour les liquides), étapes, kcal et protéines par portion, conservation, tags (protéine, légume, féculent, conservation)
+- [x] Une recette invalide (champ manquant, section ou tag inconnu, unité autre que `g` ou `ml`, id différent du nom de fichier) fait échouer la validation avec un message clair
+- [x] `recettes/index.json` est généré à partir des fichiers, trié par titre
 - [ ] Les 3 recettes réelles passent la validation
 
 ## Bloc 1.2 — Page et carte recette
@@ -167,3 +167,4 @@ Un carnet de recettes web public, consulté surtout sur téléphone. Deux sectio
 | Date | Bloc | Note (ce qui a été fait, problème rencontré, solution) |
 |---|---|---|
 | 2026-12-04 | 0 | Projet créé depuis kit-dev : vision, stack et plan validés avec Maxime. |
+| 2026-12-04 | 1.1 | Format (docs/format-recette.md), scripts/recettes.mjs + tests, validation ajoutée à verify. 3 recettes rédigées par Claude, quantités et nutrition à confirmer par Maxime avant de cocher le dernier critère. GitHub : labels, milestone Sprint 1, issues #2-#4 ; protection de main refusée depuis la session cloud (issue #5). |

@@ -1,0 +1,33 @@
+{
+  "id": "wok-canard-ramen",
+  "titre": "Wok canard-ramen",
+  "section": "rapide",
+  "portions": 2,
+  "ingredients": [
+    { "nom": "Magret de canard sans la peau", "quantite": 300, "unite": "g" },
+    { "nom": "Nouilles ramen sèches", "quantite": 160, "unite": "g" },
+    { "nom": "Brocoli", "quantite": 200, "unite": "g" },
+    { "nom": "Poivron rouge", "quantite": 150, "unite": "g" },
+    { "nom": "Champignons de Paris", "quantite": 150, "unite": "g" },
+    { "nom": "Ail", "quantite": 10, "unite": "g" },
+    { "nom": "Gingembre frais", "quantite": 10, "unite": "g" },
+    { "nom": "Sauce soja", "quantite": 30, "unite": "ml" },
+    { "nom": "Miel", "quantite": 10, "unite": "g" },
+    { "nom": "Huile de sésame", "quantite": 10, "unite": "ml" }
+  ],
+  "etapes": [
+    "Couper le magret en fines lamelles, le brocoli en petits bouquets, le poivron en lanières et les champignons en tranches.",
+    "Mélanger la sauce soja, le miel, l'ail et le gingembre hachés.",
+    "Cuire les nouilles selon le paquet, les égoutter.",
+    "Saisir le canard 2 min au wok bien chaud dans l'huile de sésame, réserver.",
+    "Sauter les légumes 4 à 5 min, remettre le canard, ajouter les nouilles et la sauce, mélanger 1 min sur le feu."
+  ],
+  "nutrition": { "kcal": 635, "proteines": 48 },
+  "conservation": "À consommer tout de suite (1 jour au frigo au maximum)",
+  "tags": {
+    "proteine": ["canard"],
+    "legume": ["brocoli", "poivron", "champignons"],
+    "feculent": ["nouilles"],
+    "conservation": ["frais"]
+  }
+}
