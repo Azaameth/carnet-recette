@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { appliquer } from './plan.mjs'
+
+const PLAN = `## 🏃 Sprints
+| Sprint | Début | Fin | Objectif | Blocs | Bilan |
+|---|---|---|---|---|---|
+| S1 | 2026-10-20 | 2026-10-27 | Socle | 1.1, 1.2 | Livré : tout |
+
+## 📍 Suivi
+| Bloc | Jalon | Contenu | Fait |
+|---|---|---|---|
+| 2.8 | Fonctionnel | Proches | [ ] |
+| 3.1 | APK | Capacitor | [ ] |
+
+- [ ] Critère A
+- [ ] Critère B
+
+## 🗂️ Registre des décisions
+| # | Date | Décision | Raison | Alternatives |
+|---|---|---|---|---|
+| D9 | 2026-10-24 | X | Y | Z |
+
+## 📝 Journal
+| Date | Bloc | Note |
+|---|---|---|
+| 2026-10-24 | 2.7 | ancienne |
+`
+
+test('cocher un bloc et un critère', () => {
+  const t = appliquer(appliquer(PLAN, ['cocher', '2.8']), ['critere', 'Critère B'])
+  assert.match(t, /\| 2\.8 \| Fonctionnel \| Proches \| \[x\] \|/)
+  assert.match(t, /\| 3\.1 \| APK \| Capacitor \| \[ \] \|/)
+  assert.match(t, /- \[x\] Critère B/)
+  assert.match(t, /- \[ \] Critère A/)
+})
+
+test('journal et décision ajoutés en fin de tableau, barres échappées, numéro suivant', () => {
+  const t = appliquer(appliquer(PLAN, ['journal', '2.8', 'a | b']), ['decision', 'D', 'R', 'A'])
+  const lignes = t.split('\n')
+  assert.match(
+    lignes[lignes.indexOf('| 2026-10-24 | 2.7 | ancienne |') + 1],
+    /\| 2\.8 \| a \\\| b \|$/,
+  )
+  assert.match(t, /\| D10 \| \d{4}-\d{2}-\d{2} \| D \| R \| A \|/)
+})
+
+test('sprint : numéro suivant, bilan vide puis rempli une seule fois', () => {
+  const t = appliquer(PLAN, ['sprint', '2026-11-10', 'Écrans | v1', '2.8, 3.1'])
+  assert.match(t, /\| S2 \| \d{4}-\d{2}-\d{2} \| 2026-11-10 \| Écrans \\\| v1 \| 2\.8, 3\.1 \| \|$/m)
+  const b = appliquer(t, ['bilan', 'S2', 'Livré : 2.8 ; reporté : 3.1'])
+  assert.match(b, /\| S2 \|.*\| Livré : 2\.8 ; reporté : 3\.1 \|$/m)
+  assert.match(b, /\| S1 \|.*\| Livré : tout \|$/m)
+})

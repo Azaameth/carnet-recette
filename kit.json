@@ -1,0 +1,15 @@
+{
+  "$commentaire": "Configuration de l'outillage Claude du projet (voir docs/kit.md). Seul fichier à adapter à la stack.",
+  "repo": "Azaameth/{{NOM_PROJET}}",
+  "signature": "> 🤖 **Claude** · assistant IA (Claude Code), qui poste via le compte Azaameth",
+  "verifications": {
+    "verify": {
+      "description": "Vérification complète, exigée avant tout commit qui touche au code",
+      "commandes": [
+        "node scripts/check-secrets.mjs",
+        "node --test .claude/hooks/*.test.mjs scripts/*.test.mjs"
+      ]
+    }
+  },
+  "formater": null
+}

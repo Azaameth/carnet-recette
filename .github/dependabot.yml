@@ -1,0 +1,12 @@
+# Mises à jour groupées, une fois par mois. Ajouter l'écosystème de la stack (npm, pip…).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
+    groups:
+      actions:
+        patterns: ['*']

@@ -1,0 +1,23 @@
+# Outillage Claude : état local (empreintes, dernier passage de « reprendre »)
+.claude/etat/
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.keystore
+service-account*.json
+
+# Dépendances et builds courants
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+
+# Système et éditeurs
+.DS_Store
+*.log
