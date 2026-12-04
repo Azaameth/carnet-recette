@@ -1,0 +1,35 @@
+{
+  "id": "curry-poulet-butternut",
+  "titre": "Curry poulet-butternut",
+  "section": "batch",
+  "portions": 6,
+  "ingredients": [
+    { "nom": "Blanc de poulet", "quantite": 900, "unite": "g" },
+    { "nom": "Courge butternut épluchée", "quantite": 1000, "unite": "g" },
+    { "nom": "Oignon", "quantite": 200, "unite": "g" },
+    { "nom": "Ail", "quantite": 10, "unite": "g" },
+    { "nom": "Gingembre frais", "quantite": 10, "unite": "g" },
+    { "nom": "Pâte de curry", "quantite": 40, "unite": "g" },
+    { "nom": "Pulpe de tomate", "quantite": 400, "unite": "g" },
+    { "nom": "Lait de coco allégé", "quantite": 400, "unite": "ml" },
+    { "nom": "Épinards frais", "quantite": 200, "unite": "g" },
+    { "nom": "Huile d'olive", "quantite": 15, "unite": "ml" },
+    { "nom": "Riz basmati (cru)", "quantite": 450, "unite": "g" }
+  ],
+  "etapes": [
+    "Couper le poulet en cubes et la butternut en dés de 2 cm ; émincer l'oignon, hacher l'ail et le gingembre.",
+    "Dans une cocotte, faire revenir l'oignon dans l'huile 5 min, ajouter l'ail, le gingembre et la pâte de curry, cuire 1 min.",
+    "Ajouter le poulet et le saisir 3 à 4 min.",
+    "Ajouter la butternut, la pulpe de tomate et le lait de coco ; couvrir et laisser mijoter 20 min, jusqu'à ce que la courge soit tendre.",
+    "Ajouter les épinards en fin de cuisson et les laisser tomber 2 min.",
+    "Cuire le riz à part, puis répartir curry et riz dans 6 boîtes."
+  ],
+  "nutrition": { "kcal": 645, "proteines": 45 },
+  "conservation": "4 jours au frigo, 3 mois au congélateur",
+  "tags": {
+    "proteine": ["poulet"],
+    "legume": ["butternut", "epinards", "tomate", "oignon"],
+    "feculent": ["riz"],
+    "conservation": ["frigo", "congelateur"]
+  }
+}

@@ -21,3 +21,6 @@ __pycache__/
 # Système et éditeurs
 .DS_Store
 *.log
+
+# Généré par scripts/recettes.mjs (local, CI, publication)
+recettes/index.json
