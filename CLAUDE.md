@@ -42,6 +42,7 @@ Détail et raisons : `docs/stack.md`.
 - `src/core/` : logique pure (mise à l'échelle des portions, filtres, recherche), testée sans navigateur dans `tests/`.
 - `src/ui/` : affichage, n'importe que `src/core/`.
 - `scripts/recettes.mjs` : validation des recettes et génération de l'index, lancé par `verify` et par la CI.
+- Quantités en grammes uniquement (`ml` pour les liquides) : jamais de cuillère, pincée ni pièce (D7).
 - Valeurs nutritionnelles toujours présentées comme des estimations.
 
 ### Sécurité
