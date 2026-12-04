@@ -59,8 +59,8 @@ Un carnet de recettes web public, consulté surtout sur téléphone. Deux sectio
 
 **Vérification :** `node scripts/verifier.mjs`.
 
-- [ ] Le format couvre : titre, section (`rapide` ou `batch`), portions de base, ingrédients (quantité, unité, équivalent en grammes pour les pièces), étapes, kcal et protéines par portion, conservation, tags (protéine, légume, féculent, conservation)
-- [ ] Une recette invalide (champ manquant, section ou tag inconnu, id différent du nom de fichier) fait échouer la validation avec un message clair
+- [ ] Le format couvre : titre, section (`rapide` ou `batch`), portions de base, ingrédients (quantité en `g`, ou en `ml` pour les liquides), étapes, kcal et protéines par portion, conservation, tags (protéine, légume, féculent, conservation)
+- [ ] Une recette invalide (champ manquant, section ou tag inconnu, unité autre que `g` ou `ml`, id différent du nom de fichier) fait échouer la validation avec un message clair
 - [ ] `recettes/index.json` est généré à partir des fichiers, trié par titre
 - [ ] Les 3 recettes réelles passent la validation
 
@@ -145,6 +145,7 @@ Un carnet de recettes web public, consulté surtout sur téléphone. Deux sectio
 | D4 | 2026-12-04 | Outillage Node LTS sans dépendance npm (`node:test`) | Rien à installer ni à mettre à jour | Jest, Vitest, ajv |
 | D5 | 2026-12-04 | GitHub Pages via GitHub Actions, repo public | Gratuit avec GitHub Free pour un repo public | Netlify, Cloudflare Pages, repo privé |
 | D6 | 2026-12-04 | Ajout de recette par PR fusionnée par Maxime | Relecture avant publication, `main` protégée | Commit direct sur `main` |
+| D7 | 2026-12-04 | Quantités uniquement en grammes, millilitres pour les liquides ; aucune mesure approximative (cuillère, pincée, pièce) | Précision des recettes et du calcul nutritionnel ; demande de Maxime | Cuillères et pièces avec équivalent en grammes |
 
 ## ⚠️ Risques
 
