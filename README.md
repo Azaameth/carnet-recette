@@ -21,6 +21,7 @@ npx serve .                 # puis ouvrir l'adresse affichée
 ## Documentation
 
 - [`docs/plan-projet.md`](docs/plan-projet.md) : sprints, blocs, décisions, journal ;
+- [`docs/backlog.md`](docs/backlog.md) : backlog détaillé par épopée ;
 - [`docs/stack.md`](docs/stack.md) : stack technique et ses raisons ;
 - [`docs/kit.md`](docs/kit.md) : outillage Claude (kit-dev) ;
 - [`CLAUDE.md`](CLAUDE.md) : passation pour les sessions de Claude Code.
