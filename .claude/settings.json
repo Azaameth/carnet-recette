@@ -23,7 +23,7 @@
       "Bash(gh pr checks*)",
       "Bash(gh run list*)",
       "Bash(gh run view*)",
-      "Bash(gh api repos/Azaameth/{{NOM_PROJET}}/*)"
+      "Bash(gh api repos/Azaameth/carnet-recette/*)"
     ],
     "deny": [
       "Read(./.env)",

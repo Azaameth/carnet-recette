@@ -1,6 +1,6 @@
 {
   "$commentaire": "Configuration de l'outillage Claude du projet (voir docs/kit.md). Seul fichier à adapter à la stack.",
-  "repo": "Azaameth/{{NOM_PROJET}}",
+  "repo": "Azaameth/carnet-recette",
   "signature": "> 🤖 **Claude** · assistant IA (Claude Code), qui poste via le compte Azaameth",
   "verifications": {
     "verify": {
